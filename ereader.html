@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pocket e-reader redesign · Luke Pronga</title>
+<meta name="description" content="Case study: redesigning the XTEINK X3 pocket e-reader so first-time readers can use it without instructions. User research, House of Quality, concepts, Pugh selection, works-like and looks-like prototypes.">
+<meta property="og:title" content="Pocket e-reader redesign · Luke Pronga">
+<meta property="og:image" content="assets/img/cover_ereader.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
+
+<nav class="nav" aria-label="Main">
+  <a class="home" href="index.html">Luke Pronga</a>
+  <a href="index.html#work">Work</a>
+  <a href="index.html#about" class="hide-s">About</a>
+  <a href="https://www.linkedin.com/in/luke-pronga/" class="hide-s">LinkedIn</a>
+  <a class="cta" href="index.html#contact">Contact</a>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="cs-hero">
+  <div class="wrap">
+    <p class="label rv">Case study · ME 392M Product Design · Fall 2026</p>
+    <h1 class="rv">Pocket e-reader redesign</h1>
+    <p class="lead read rv" style="margin-top:24px">I redesigned the XTEINK X3 pocket e-reader so a first-time reader can use it without instructions. The redesign adds a dedicated power button, on-screen key icons that match each key’s shape and place, USB-C charging and a tougher shell. It ends in a working prototype and a 3D-printed form.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="cs-cover rv cover-wrap"><img src="assets/img/cover_ereader_bg.jpg" alt="CAD render of the final R2-A form" width="1800" height="960"><video class="cover-vid" autoplay muted loop playsinline preload="auto" poster="assets/video/workslike_demo_poster.jpg" aria-label="The working prototype powering on, turning pages, opening a chapter and powering off"><source src="assets/video/workslike_loop.mp4" type="video/mp4"></video></div>
+  <div class="facts rv">
+    <div><b>Role</b><span>Solo: research, product design, CAD, electronics, firmware</span></div>
+    <div><b>Timeline</b><span>Sept to Dec 2026<br>13 weeks</span></div>
+    <div><b>Methods</b><span>Think-aloud interviews, survey, HoQ, TRIZ, Pugh</span></div>
+  </div>
+</div>
+
+<!-- ============ OVERVIEW ============ -->
+<section class="sec" id="overview">
+  <div class="wrap">
+    <div class="split">
+      <div class="side rv"><p class="label">Overview</p><h3>All five testers struggled to start the X3</h3></div>
+      <div>
+        <p class="big rv">In my survey of 138 readers, 54% said their phone is what keeps them from reading more. A small e-reader could take some of that phone time, but when five people tried the XTEINK X3, all five struggled to turn it on or tell what its keys did.</p>
+        <div class="rv" style="margin-top:48px">
+          <div class="block" style="margin:0">
+            <p class="eyebrow">What was wrong with the X3</p>
+            <ul style="margin:0">
+              <li>No obvious way to power on or off</li>
+              <li>Two-part rocker keys, and hints that vanish while reading</li>
+              <li>Fragile: owners rate durability 3.53 of 5, its lowest score</li>
+              <li>Charges only on a proprietary pogo-pin dock (spring-loaded contacts that fit only its own charger), not a standard USB-C cable</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats rv" style="margin-top:96px">
+      <div class="stat"><div class="n">5</div><div class="d">think-aloud interviews with an X3</div></div>
+      <div class="stat"><div class="n">138</div><div class="d">valid survey responses from three reader communities</div></div>
+      <div class="stat"><div class="n">7</div><div class="d">3D-printed forms tested in people’s hands</div></div>
+      <div class="stat"><div class="n">≈$55</div><div class="d">parts per unit, vs ~$70–80 for an X3</div></div>
+    </div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<!-- ============ RESULT ============ -->
+<section class="sec" id="result">
+  <div class="wrap">
+    <div class="split" style="margin-bottom:56px">
+      <div class="side rv"><p class="label">The result</p></div>
+      <div>
+        <h2 class="rv">Final design: R2-A, with page keys on a thumb rail</h2>
+        <p class="lead rv">R2-A has a 4.26-inch e-paper screen in a 67.8 × 119.4 × 12.05 mm body. It is only 4 mm wider than the X3 and 22 mm longer, to fit the bigger screen. In the video, the working prototype powers on, turns pages, opens a chapter and powers off on my firmware.</p>
+      </div>
+    </div>
+
+    <div class="showcase rv">
+      <figure class="sc">
+        <div class="tile vid">
+          <video controls muted playsinline preload="metadata" poster="assets/video/workslike_demo_poster.jpg">
+            <source src="assets/video/workslike_demo.mp4" type="video/mp4">
+            <a href="assets/video/workslike_demo.mp4">Download the demo video</a>
+          </video>
+        </div>
+        <figcaption><b>Works-like prototype.</b> It powers on, turns pages, opens a chapter and powers off on my firmware.</figcaption>
+      </figure>
+      <figure class="sc">
+        <div class="tile" style="padding:32px"><img src="assets/img/r2a_render.png" alt="R2-A thumb rail render" style="object-fit:contain"></div>
+        <figcaption><b>Looks-like model.</b> The R2-A form in CAD, 67.8 × 119.4 × 12.05 mm.</figcaption>
+      </figure>
+    </div>
+
+    <div class="showcase rv" style="margin-top:16px">
+      <figure class="sc">
+        <div class="tile ph"><img src="assets/img/r2a_inhand_left.jpg" alt="Printed R2-A in the left hand" loading="lazy"></div>
+        <figcaption><b>Left hand.</b> The printed R2-A form in the left hand.</figcaption>
+      </figure>
+      <figure class="sc">
+        <div class="tile ph"><img src="assets/img/r2a_inhand_right.jpg" alt="Printed R2-A in the right hand" loading="lazy"></div>
+        <figcaption><b>Right hand.</b> The same form in the right hand.</figcaption>
+      </figure>
+    </div>
+
+    <div class="feat rv">
+      <div class="fmedia"><img src="assets/img/power_top.png" alt="Front view of R2-A showing the OFF screen and the orange power button, marked with the power symbol, on the top edge"></div>
+      <div>
+
+        <h3>A power button on the top edge, where testers looked for it</h3>
+        <p>Testers expected power there, “like a phone.” Not everyone looks for power on the top edge, so the OFF screen points to the button, and the beta adds the standard power symbol to it. The symbol also sets it apart from the smooth Prev key, which has the same shape. Holding power for one second turns the reader off and leaves the book and your progress on screen, since e-paper keeps an image with no power.</p>
+        <p class="muted">All 5 interviewees struggled to power on the X3. P4 suggested, “Put an obvious power button or a symbol or something.”</p>
+      </div>
+    </div>
+    <div class="feat rv">
+      <div class="fmedia duo"><img class="scr" src="assets/img/fw_reading.png" alt="Reading screen with smooth Prev, round Menu and ridged Next icons in the hint bar"><img src="assets/img/analogy_keys.png" alt="Smooth Prev and ridged Next keys" style="align-self:center"></div>
+      <div>
+
+        <h3>Separate page keys, told apart by touch and drawn on screen by shape</h3>
+        <p>Next and Prev sit on a thumb rail, the same size but different to the touch: ridged Next, smooth Prev (an idea from a TV remote’s raised dot). The screen draws each key by its shape, ridged Next, smooth Prev and round Menu, in the hint bar at the bottom of every screen, so a new reader can match the screen to the keys. Menu sits inside a guard ring so it can’t be pressed by accident.</p>
+        <p class="muted">Every tester was confused by the X3’s two-part keys. With distinct keys, round-1 testers called the controls “a lot more clear.”</p>
+      </div>
+    </div>
+    <div class="feat rv">
+      <div class="fmedia"><img src="assets/img/beta_layout.png" alt="Beta packaging layout"></div>
+      <div>
+
+        <h3>USB-C charging and a screen recessed on foam</h3>
+        <p>Standard USB-C on the top edge replaces the X3's proprietary pogo-pin dock. A 1000 mAh battery (the X3 has 650). The screen floats on foam, 1.5 mm below a raised lip, inside a 12 mm shell held together by screws, so it can be opened and repaired.</p>
+        <p class="muted">Durability was the biggest unmet need in the survey (importance 4.20, owner rating 3.53). One Reddit user wrote, “my only pet peeve is the pogo.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEASURED UP ============ -->
+<section class="sec" id="results">
+  <div class="wrap">
+    <div class="split">
+      <div class="side"><p class="label">Results</p></div>
+      <div>
+        <h2>The prototype meets its size, power and cost targets</h2>
+        <p class="lead">The targets that depend on new users, such as power-on time and keys named unaided, need testing on the beta. Two round-1 accessories, the folio cover and the bumper, failed in rigid PLA.</p>
+        <div class="tbl meas"><table>
+        <tr><th>Spec</th><th>Target</th><th>R2-A prototype</th><th>Status</th></tr>
+        <tr><td>Width</td><td>≤ 70 mm</td><td>67.8 mm</td><td class="ok">Met</td></tr>
+        <tr><td>Length</td><td>≤ 120 mm</td><td>119.4 mm</td><td class="ok">Met</td></tr>
+        <tr><td>Thickness</td><td>≤ 12.5 mm</td><td>12.05 mm</td><td class="ok">Met</td></tr>
+        <tr><td>Screen diagonal</td><td>≥ 4.0 in</td><td>4.26 in</td><td class="ok">Met</td></tr>
+        <tr><td>Battery</td><td>≥ 1000 mAh</td><td>1000 mAh</td><td class="ok">Met</td></tr>
+        <tr><td>USB-C charging</td><td>Yes</td><td>Yes</td><td class="ok">Met</td></tr>
+        <tr><td>Screen recess below lip</td><td>≥ 1.0 mm</td><td>1.5 mm</td><td class="ok">Met in CAD</td></tr>
+        <tr><td>Parts cost per unit</td><td>≤ $55*</td><td>≈ $55</td><td class="ok">Met</td></tr>
+        <tr><td>Power-on time, new user</td><td>≤ 10 s*</td><td>Not yet tested</td><td class="tbd">Beta test</td></tr>
+        <tr><td>Keys named unaided</td><td>≥ 80%</td><td>Not yet tested</td><td class="tbd">Beta test</td></tr>
+        <tr><td>First-use task time</td><td>≤ 180 s* (X3: 516 s)</td><td>Not yet tested</td><td class="tbd">Beta test</td></tr>
+        <tr><td>Drop height survived</td><td>1.0 m</td><td>Not yet tested</td><td class="tbd">Beta test</td></tr>
+        </table></div>
+        <p class="muted">* I assumed these targets and still need to confirm them with users. The works-like prototype runs every key, the battery, USB-C charging and the microSD card, and the beta shell is laid out in CAD to hold the same parts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<!-- ============ PROCESS ============ -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="split" style="margin-bottom:40px">
+      <div class="side rv"></div>
+      <div>
+        <h2 class="rv">Design process</h2>
+      </div>
+    </div>
+
+    <div class="tabbar-wrap">
+    <nav class="tabbar" aria-label="Process stages">
+      <a class="tab" href="#research" data-tab="research">Research</a>
+      <a class="tab" href="#define" data-tab="define">Define</a>
+      <a class="tab" href="#ideate" data-tab="ideate">Ideate</a>
+      <a class="tab" href="#prototype" data-tab="prototype">Prototype & test</a>
+      <a class="tab" href="#select" data-tab="select">Select</a>
+      <a class="tab" href="#build" data-tab="build">Build</a>
+      <a class="tab" href="#beta" data-tab="beta">Beta & next</a>
+    </nav>
+    <details class="jump"><summary>Deliverables</summary><div class="jump-menu"><a href="#mission">Mission</a><a href="#needfinding">Needfinding</a><a href="#personas">Personas</a><a href="#blackbox">Functional models</a><a href="#hoq">House of Quality</a><a href="#ideas">Idea generation</a><a href="#round1">Early prototypes</a><a href="#feedback">User feedback</a><a href="#selection">Concept selection</a><a href="#workslike">Works-like prototype</a><a href="#lookslike">Looks-like prototype</a><a href="#betaplan">Beta plan</a><a href="#future">Future work</a></div></details>
+    </div>
+
+    <div class="panel" id="research">
+<div class="block" id="mission">
+    <p class="eyebrow">Mission statement</p>
+    <p class="mission" style="font-size:20px;margin:0">An open-source pocket e-reader, comparably priced to an XTEINK X3, that a first-time reader can start using without instructions and carry every day.</p>
+</div>
+<div class="block" id="problem">
+    <h2>54% of readers say their phone keeps them from reading more</h2>
+    <div class="g4" style="margin-top:24px">
+      <div class="card"><p class="stat">54%</p><p>say their phone is what stops them reading more</p></div>
+      <div class="card"><p class="stat">72%</p><p>check social media in a 2 to 15 minute break; 55% read</p></div>
+      <div class="card"><p class="stat">4.08</p><p>agree “I wish I read more” (of 5)</p></div>
+      <div class="card"><p class="stat">4.07</p><p>agree “I scroll more than I’d like” (of 5)</p></div>
+    </div>
+    <p class="cap">In the 138 valid survey responses, people who wished they read more also tended to regret their scrolling (r = 0.43).</p>
+
+    <h3>The X3 is hard to start, fragile, dock-charged and locked down</h3>
+    <div class="g4">
+      <div class="card"><h4>Hard to start</h4><p>All 5 first-time users struggled to power it on or tell what its buttons did. <i>“I cannot figure out how to turn this thing on.”</i> (P4)</p></div>
+      <div class="card"><h4>Fragile</h4><p>Owners rate their e-reader’s durability 3.53 of 5 but its importance 4.20: the biggest gap of any feature. <i>“I treat it with kid gloves.”</i> (Reddit)</p></div>
+      <div class="card"><h4>No USB-C</h4><p>It charges only through a proprietary pogo-pin dock. <i>“My only pet peeve is the pogo.”</i> (Reddit)</p></div>
+      <div class="card"><h4>Locked firmware</h4><p>Open-source CrossPoint firmware needs a specially unlocked unit (~$80 from the official store vs ~$70 on Amazon).</p></div>
+    </div>
+</div>
+<div class="block" id="needfinding">
+    <p class="eyebrow">Customer needfinding</p>
+    <h2>5 interviews and 138 survey responses became 38 weighted needs</h2>
+    <p>I used three sources: five in-person <b>think-aloud interviews</b> with an X3 (so I could watch what people did as well as hear what they said), an online <b>survey</b> of 138 readers, and coded <b>written comments</b> from the survey and Reddit. Each interview followed Green’s Contextual Needs Assessment (CNA), and every quote was coded into a need on Voice of Customer sheets.</p>
+
+    <h3>On the X3, a first-use task took 270 to 710 seconds</h3>
+    <p>Each participant got an X3 and one task: <b>power on, open a book, go to Chapter 5, add a bookmark, return to it, power off</b>. All five finished, but it took 270 to 710 seconds (mean 516 s).</p>
+    <div class="tbl"><table>
+      <tr><th>Participant</th><th class="c">Time</th><th class="c">Hints</th><th class="c">Difficulty (1 easy, 7 hard)</th><th>What went wrong</th></tr>
+      <tr><td>P1, Kindle owner, 18–24</td><td class="c">270&nbsp;s</td><td class="c">1</td><td class="c">2</td><td>Unsure which half of each rocker key to press; accidental second bookmark</td></tr>
+      <tr><td>P2</td><td class="c">470&nbsp;s</td><td class="c">0</td><td class="c">2</td><td>About 8 tries to power on; froze the device with the top-left key</td></tr>
+      <tr><td>P3</td><td class="c">530&nbsp;s</td><td class="c">0</td><td class="c">4</td><td>Pressed every key and combo before power on; never found the side page-turn keys</td></tr>
+      <tr><td>P4, retired</td><td class="c">600&nbsp;s</td><td class="c">0</td><td class="c">6</td><td>“Getting angry” trying to power on; key labels vanish while reading; looked for power off in the menu</td></tr>
+      <tr><td>P5, 55+</td><td class="c">710&nbsp;s</td><td class="c">3</td><td class="c">3</td><td>Held the reset key first; tried to tap the printed table of contents; unsure the bookmark was set</td></tr>
+    </table></div>
+
+    <h3>Each key quote led to a design change</h3>
+    <div class="g2">
+      <div class="card"><p class="quote">“I cannot figure out how to turn this thing on.”</p><p class="who">P4, retired</p><p class="arrow">Need: <b>powers on in a discoverable way</b> → Design: <b>a dedicated power button on the top edge</b></p></div>
+      <div class="card"><p class="quote">“I was fat fingering it… which part of the button do I click?”</p><p class="who">P1, Kindle owner</p><p class="arrow">Need: <b>tells each button apart by feel and sight</b> → Design: <b>three distinct keys</b></p></div>
+      <div class="card"><p class="quote">“When you’re holding it in one hand, the side buttons are pretty handy.”</p><p class="who">P4, retired</p><p class="arrow">Need: <b>turns pages one-handed</b> → Design: <b>Next and Prev on a thumb rail</b></p></div>
+      <div class="card"><p class="quote">“I like having a device that’s reading and reading only.”</p><p class="who">P1, Kindle owner</p><p class="arrow">Need: <b>keeps reading free of other apps</b> → Design: <b>no apps; opens straight to your page</b></p></div>
+    </div>
+
+    <h3>Every quote became a need, ranked MUST to NICE</h3>
+    <p>Every quote and observation from the five interviews went onto a Voice of Customer sheet, was rewritten as a need (what, not how) and was tagged MUST, SHOULD, GOOD or NICE. Some examples from the sheets:</p>
+    <div class="tbl"><table>
+      <tr><th>Who</th><th>What they said or did</th><th>Interpreted need</th><th class="c">Importance</th></tr>
+      <tr><td>P4</td><td>“I cannot figure out how to turn this thing on.”</td><td>Powers on in a discoverable way</td><td class="c">MUST</td></tr>
+      <tr><td>P5</td><td>“Knowing the buttons while you’re in the book, because it doesn’t give a menu when you’re in the book.”</td><td>Shows button functions while reading</td><td class="c">MUST</td></tr>
+      <tr><td>P1</td><td>“I like that I can be in total darkness with the Kindle and it’s just like the gentle paper light thing.”</td><td>Lights text gently for reading in the dark</td><td class="c">MUST</td></tr>
+      <tr><td>P1</td><td>“I like having a device that’s reading and reading only.”</td><td>Keeps reading free of other apps and notifications</td><td class="c">MUST</td></tr>
+      <tr><td>P5</td><td>“But it doesn’t show me that I put a bookmark on it. Let me double check.”</td><td>Confirms bookmarks visibly</td><td class="c">GOOD</td></tr>
+      <tr><td>P5</td><td><i>Observed: tapped and tried to swipe the screen at least 3 times.</i></td><td>Matches the controls new users expect</td><td class="c">GOOD</td></tr>
+      <tr><td>P5</td><td>“It’d be nice if they can last two days… maybe eight hours.”</td><td>Lasts at least 8 hours of reading per charge</td><td class="c">GOOD</td></tr>
+    </table></div>
+
+    <details>
+      <summary>Show the Combined Context Scenario (Green’s CNA)</summary>
+      <p class="muted" style="margin-top:12px">Green’s Contextual Needs Assessment asks the same context questions (how, where, who) of every interviewee, then merges the answers into one scenario the design has to serve.</p>
+      <div class="tbl"><table>
+        <tr><th>Context factor</th><th>Combined scenario (P1 to P5)</th></tr>
+        <tr><td colspan="2" style="background:var(--soft);font-weight:700;color:var(--accent)">How: usage</td></tr>
+        <tr><td>Task application</td><td>Leisure reading to relax, unwind before sleep, or escape; most also want it to replace some phone scrolling. Two patterns: long sessions at home (P4, P5) and short sessions in spare moments they now fill with their phone (P1, P3, P5).</td></tr>
+        <tr><td>Task quality</td><td>Clear, high-contrast text at an adjustable size (participants chose 12, 14, 14, 16 and 18 pt), readable in dim light, with enough text per page to avoid constant page turns.</td></tr>
+        <tr><td>Task duration</td><td>10 to 30 minutes typically (P1, P4); up to an hour a day (P2); multi-hour binges once hooked (P5).</td></tr>
+        <tr><td>Ruggedness</td><td>Carried loose in bags and pockets next to keys and laptops. Most trust the device but worry about the case wearing out (P3) or losing it (P4); survey owners worry far more about cracked screens.</td></tr>
+        <tr><td>Operator position</td><td>Lying on a side in bed (P1), reclining on a couch (P5), at a desk (P2) or in the bathroom (P4). One-handed use is expected; thumbs struggle to reach the lower buttons (P3, P4).</td></tr>
+        <tr><td colspan="2" style="background:var(--soft);font-weight:700;color:var(--accent)">Where: environment</td></tr>
+        <tr><td>Surroundings</td><td>Mostly at home: bed, couch, desk, bathroom. Wished-for: in bed next to a sleeping partner (P4) and out and about (P2).</td></tr>
+        <tr><td>Light and climate</td><td>Dark bedrooms are the main gap: with the lights off, P3 and P4 could not read the X3 at all. Also poolside (P1) and bathroom humidity (P4).</td></tr>
+        <tr><td>Storage</td><td>Pocket, purse, bag pocket, desk, or magnetically on the back of a phone.</td></tr>
+        <tr><td>Energy</td><td>Charging from nightly (P4) to at least 8 hours of reading or 2 days (P5); USB-C preferred over the pogo charger, and it should work with the case on (P3).</td></tr>
+        <tr><td colspan="2" style="background:var(--soft);font-weight:700;color:var(--accent)">Who: customers</td></tr>
+        <tr><td>Users</td><td>Adults 18 to 24 and 55+, from daily readers to people who rarely read; all own smartphones and 4 of 5 want to read more.</td></tr>
+        <tr><td>Tolerance for complexity</td><td>Low tolerance for hidden controls: ease ratings 2, 2, 4, 6 and 3 (1 = very easy), task times 4.5 to 12 minutes; the 55+ participants took longest.</td></tr>
+        <tr><td>Cost expectations</td><td>Would pay $50 to about $130 (median about $100), one outlier up to $200. Prefer books they already own; no subscriptions.</td></tr>
+        <tr><td>Setup expectations</td><td>Expect to download books on the device over Wi-Fi (P2, P4, P5); a computer is a fallback (P1, P4). First use should teach the controls (P4).</td></tr>
+      </table></div>
+    </details>
+
+    <h3>The survey drew 147 responses in two days</h3>
+    <div class="g2">
+      <div>
+        <p>I posted a Google Forms survey to r/XTEINK, r/xteinkereader and r/ereader on Oct 12 and 13, 2026. It got 147 responses. Nine failed the attention check, leaving <b>138 valid</b>, and 122 of those people have used an e-reader.</p>
+        <p class="note">The sample leans toward e-reader enthusiasts: 62 of the 122 owners use an XTEINK.</p>
+      </div>
+      <figure style="margin:0"><a href="assets/img/survey_outline.png"><img class="zoom" src="assets/img/survey_outline.png" alt="Outline of the six survey sections" loading="lazy"></a></figure>
+    </div>
+
+    <div class="g2" style="margin-top:24px">
+      <figure style="margin:0"><a href="assets/img/survey_barriers.png"><img class="zoom" src="assets/img/survey_barriers.png" alt="Chart: what stops respondents from reading more" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_short_breaks.png"><img class="zoom" src="assets/img/survey_short_breaks.png" alt="Chart: what respondents do in short breaks" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_phone_habits.png"><img class="zoom" src="assets/img/survey_phone_habits.png" alt="Chart: agreement with reading and phone habit statements" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_used_most.png"><img class="zoom" src="assets/img/survey_used_most.png" alt="Chart: e-reader used most by owners" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_feature_mean.png"><img class="zoom" src="assets/img/survey_feature_mean.png" alt="Chart: mean importance of each feature" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_feature_stacked.png"><img class="zoom" src="assets/img/survey_feature_stacked.png" alt="Chart: distribution of importance ratings per feature" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_owner_ratings.png"><img class="zoom" src="assets/img/survey_owner_ratings.png" alt="Chart: owners' ratings of their current e-reader" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_importance_vs_rating.png"><img class="zoom" src="assets/img/survey_importance_vs_rating.png" alt="Chart: importance vs how owners rate their e-reader; durability has the biggest gap" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_ideal_size.png"><img class="zoom" src="assets/img/survey_ideal_size.png" alt="Chart: ideal size for an everyday reading device" loading="lazy"></a></figure>
+      <figure style="margin:0"><a href="assets/img/survey_written_themes.png"><img class="zoom" src="assets/img/survey_written_themes.png" alt="Chart: most-mentioned needs in written comments from the survey and Reddit" loading="lazy"></a></figure>
+    </div>
+    <p style="margin-top:20px">Three charts shaped the design most. Durability has the biggest gap between importance (4.20) and owners' rating (3.53). 44% want a small-phone size, which set the length target. And the written comments from the survey and Reddit, coded into needs, put lighting at the top.</p>
+
+    <div class="g2" style="margin-top:24px;align-items:center">
+      <figure style="margin:0"><a href="assets/img/survey_light_paradox.png"><img class="zoom" src="assets/img/survey_light_paradox.png" alt="Chart: backlight and button importance by device owned" loading="lazy"></a></figure>
+      <div class="note" style="margin:0"><b>The light paradox.</b> XTEINK owners rate a front light 3.11, Kindle owners 4.04: people value what they already have. Yet lighting was the top written theme (14 mentions) and a MUST for 4 of 5 interviewees. The X3 I redesigned has no front light either; XTEINK sells a clip-on light separately. I kept the light as an optional clip-on accessory, held by magnets on the back, so the core device stays thin, simple and cheap.</div>
+    </div>
+
+    <h3>38 needs, weighted 1 to 5 by a fixed rule</h3>
+    <p>For needs the survey measured, a mean importance of 4.20 or more scored 5, 4.00 to 4.19 scored 4, and anything lower scored 3. A need gained 1 point if 3 or more interviewees raised it, and 1 more if it had 8 or more written mentions. Needs the survey didn’t measure scored 5 if 2 or more interviewees called them a MUST or all 5 struggled with them. Obvious power on and off is a <b>latent need</b>: all 5 interviewees struggled with it, but no survey respondent mentioned it.</p>
+    <details>
+      <summary>Show all 38 weighted needs with evidence</summary>
+<div class="tbl"><table><tr><th class="c">Wt</th><th>Customer need</th><th>Evidence</th></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Reading experience</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Displays a glare-free, paper-like page</td><td>MUST for P1, P4, P5; all 5 praised the e-ink look (P4: &quot;looks like a printed page... no glare&quot;).</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Lights the page for reading in the dark without disturbing others</td><td>MUST for P1-P4, GOOD for P5; top written survey theme (14 mentions). Survey ’Backlight’ rating was only 3.49 (sd 1.21): many owners accept no light, but those who want it want it strongly. P4 wants to read in bed while his wife sleeps.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Adjusts text size across a wide range</td><td>Chosen sizes: P1 12 pt, P2 18 pt, P3 14 pt, P4 16 pt, P5 14 pt (default 14). MUST for P2; GOOD for P3, P4. 2 survey mentions (’tiny fonts aren’t’ great).</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Shows high contrast between text and page</td><td>MUST for P2 (’too gray... wouldn’t help me read in a darker area’); 1 survey mention (dark mode).</td></tr>
+<tr><td class="c"><span class="w g">3</span></td><td>Fits enough text per page to limit page turns, with comfortable margins</td><td>GOOD for P1 (too much clicking), SHOULD for P4 (margins), P5 (wants more text); P3 liked fewer words per page.</td></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Size and feel</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Feels comfortable and secure to hold in one hand</td><td>Survey: comfortable to hold 4.43 (highest), one-handed use 4.19. Raised by P1, P2, P4, P5; 4 written mentions.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Weighs little</td><td>Survey 4.04. P2 (’really light’), P5 (lighter than her Pro Max phone); 2 written mentions.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Stays pocket-sized: slightly longer than the X3, smaller than a phone</td><td>Survey ideal size: small phone (about 4&quot;) 61 of 138, the top choice. P3 +0.5&quot;, P4 +1&quot; longer but not wider, P1 phone-sized; 11 written mentions about size (people disagree on how small).</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Carries easily in a pocket, purse, or with a phone</td><td>P1 purse, P2 pocket, P3 bag pocket, P4 and P5 on the back of a phone; 2 survey mentions worry magnets near a phone.</td></tr>
+<tr><td class="c"><span class="w g">3</span></td><td>Places every control within thumb reach without the device wobbling</td><td>GOOD for P3 (thumbs strain, device wobbles) and P4 (can barely reach lower-left); 1 written mention on button placement.</td></tr>
+<tr><td class="c"><span class="w g">2</span></td><td>Looks sleek and well made</td><td>P2, P3, P5 (NICE).</td></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Controls and ease of use</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Powers on and off in an obvious way</td><td>All 5 struggled to power on (P4: ’I cannot figure out how to turn this on’); MUST for P3, P4, P5; P4 looked for power off in the menu. Latent need: no survey respondent mentioned it.</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Makes every button&#x27;s function obvious by sight, feel, and on-screen labels, including while reading</td><td>All 5 struggled to tell what the buttons did; the two-part bottom buttons confused everyone. MUST for P5; GOOD for P1, P2, P3, P4. On-screen hints disappear in the reading view.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Jumps to chapters and bookmarks easily, with clear confirmation</td><td>GOOD for P3, P4, P5 (bookmark icon too small to notice); P5 tried the printed table of contents.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Turns pages with physical buttons, in more than one way</td><td>Survey 3.54; 8 written mentions; P4 liked side buttons, P5 liked having options. P1, P3 and P4 never found the side buttons during the task.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Teaches the controls on first use</td><td>GOOD for P4 (ease 6 of 7 without an orientation, 3 with one); 5 written mentions on setup; P1 valued intuitive design.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Prevents accidental resets, presses, and bookmarks</td><td>MUST for P2 (device froze from the reset button); P1 made an accidental bookmark; P4 worried about tight button spacing.</td></tr>
+<tr><td class="c"><span class="w g">3</span></td><td>Keeps menus simple and labels consistent</td><td>SHOULD for P2, P3 (Select vs Open); 3 written mentions on a simple UI.</td></tr>
+<tr><td class="c"><span class="w g">2</span></td><td>Lets the reader tap or swipe to navigate</td><td>GOOD for P5 (her one change; tried touching the screen 3+ times); P1 to P4 also expected or tried touch. Conflicts with written comments asking for buttons and no touchscreen.</td></tr>
+<tr><td class="c"><span class="w g">2</span></td><td>Presses quietly with a consistent, solid feel</td><td>SHOULD for P3 (click is distracting); 2 written mentions (cheap-feeling buttons, a case that makes buttons hard to press).</td></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Durability</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Withstands drops and everyday carry</td><td>Survey importance 4.17, but owners rated their e-reader’s durability lowest of all (3.53). 13 written mentions; Reddit: ’I treat it with kid gloves.’ P1, P3 expect it to survive a bag.</td></tr>
+<tr><td class="c"><span class="w g">3</span></td><td>Protects the device with a case that is easy to open and clean and doesn&#x27;t block buttons</td><td>P3 (flimsy edge, stains), P5 (reader popped out of the case), P1 (likes the cover); 2 written mentions.</td></tr>
+<tr><td class="c"><span class="w g">3</span></td><td>Tolerates damp hands and humidity</td><td>P1 (poolside), P4 (bathroom reading).</td></tr>
+<tr><td class="c"><span class="w g">2</span></td><td>Can be repaired to last for years</td><td>2 written mentions.</td></tr>
+<tr><td class="c"><span class="w g">2</span></td><td>Stays noticeable so it isn&#x27;t lost</td><td>P4 (could fall out of a bag unnoticed).</td></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Power</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Lasts a long time per charge</td><td>Survey 4.23; owners already satisfied (4.49). P3, P4, P5 (at least 8 hours or 2 days); 5 written mentions.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Charges with a standard USB-C cable, with the case on</td><td>MUST for P3 (worried a lost pogo charger ends the device); 5 written mentions + Reddit (’my only pet peeve is the pogo’).</td></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Books and software</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Loads books easily, ideally right on the device</td><td>Survey 4.23, owners’ satisfaction 3.97; 8 written mentions; P2, P4, P5 expect Wi-Fi or a store on the device.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Works with books the reader already owns, outside any one store</td><td>GOOD for P3 (doesn’t want to rebuy); 6 written mentions about closed ecosystems.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Responds quickly and runs without crashing</td><td>8 written mentions; P2’s device froze.</td></tr>
+<tr><td class="c"><span class="w g">3</span></td><td>Lets the reader customize the software</td><td>Survey 3.68; P3 likes customization.</td></tr>
+<tr><td class="c"><span class="w g">3</span></td><td>Supports reading tools (dictionary, text-to-speech, flashcards, library loans)</td><td>5 written mentions, each a different tool.</td></tr>
+<tr><td class="c"><span class="w g">2</span></td><td>Holds several books to switch between</td><td>GOOD for P5.</td></tr>
+<tr><td class="c"><span class="w g">2</span></td><td>Opens common book formats (EPUB, PDF)</td><td>2 written mentions.</td></tr>
+<tr><td class="c"><span class="w g">1</span></td><td>Syncs and backs up reading progress</td><td>1 written mention (2 including a response that failed the attention check).</td></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Reading habits</td></tr>
+<tr><td class="c"><span class="w">5</span></td><td>Makes reading as quick and appealing to pick up as a phone</td><td>MUST for P1, P3; GOOD for P4, P5. Survey: ’I scroll more than I’d like’ 4.07; ’I’d rather spend phone time on something meaningful’ 3.99; phone distraction was the top barrier.</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Keeps reading free of distractions and notifications</td><td>MUST for P1; GOOD for P5 (keeps reading off her phone); 2 written mentions (one read 3 books in a month after switching).</td></tr>
+<tr><td colspan="3" style="background:var(--soft);font-weight:700;color:var(--accent)">Cost</td></tr>
+<tr><td class="c"><span class="w g">4</span></td><td>Costs about $100 or less</td><td>Survey ’Low price’ 3.75. Interviewees would pay: P1 under $75, P2 about $100, P3 $100 to $130, P4 under $200, P5 $50. Mission statement target: about $95.</td></tr>
+</table></div>
+    </details>
+</div>
+<div class="block" id="personas">
+    <p class="eyebrow">Personas</p>
+    <h2>Two personas: a distracted student and an e-reader enthusiast</h2>
+    <p>I built two personas from the interviews, the survey and Reddit comments. Sergio is the primary user, a reader who loses spare minutes to scrolling. Nora represents the e-reader owners who made up most of the survey.</p>
+    <div class="g2" style="align-items:start">
+      <div class="card">
+        <div style="display:grid;grid-template-columns:130px 1fr;gap:18px;align-items:center">
+          <img src="assets/img/persona_sergio.jpg" alt="Persona photo for Sergio" style="border-radius:8px;object-fit:cover;height:170px;width:130px" loading="lazy">
+          <div><span class="tag">Primary</span><h3 style="margin:8px 0 4px">Sergio, 20</h3><p class="muted" style="margin:0">A college sophomore in a shared dorm room who scrolls when he means to read. His budget is about $75 to $100.</p></div>
+        </div>
+        <p class="quote" style="margin-top:16px">“It’s easy to get sucked into electronic stuff… it’s easier to just watch another show on TV.”</p>
+        <h4>Goals</h4><ul><li>Swap some scrolling for reading, without planning for it</li><li>Read in bed without the overhead light waking his roommate</li><li>Get back to a book a month</li></ul>
+        <h4>Frustrations</h4><ul><li>A book is too bulky when he has no bag; the phone is always in his pocket</li><li>Phone reading ends in notifications and apps</li><li>Small default text and unlabeled buttons make a new device feel like work</li></ul>
+        <h4>Scenario: Wednesday, 11 pm</h4><p>The lights are off and he has been scrolling for 45 minutes. He needs a reader that lives in his pocket, turns on without fumbling, shows big, clear text and opens right where he left off.</p>
+        <p class="muted">I based Sergio on P1 to P5 and the survey, where phone distraction was the top barrier (54%).</p>
+      </div>
+      <div class="card">
+        <div style="display:grid;grid-template-columns:130px 1fr;gap:18px;align-items:center">
+          <img src="assets/img/persona_nora.jpg" alt="Persona photo for Nora" style="border-radius:8px;object-fit:cover;height:170px;width:130px" loading="lazy">
+          <div><span class="tag">Secondary</span><h3 style="margin:8px 0 4px">Nora, 31</h3><p class="muted" style="margin:0">A project coordinator with a long commute who already owns a pocket e-reader and reads 3 or 4 books a month.</p></div>
+        </div>
+        <p class="quote" style="margin-top:16px">“I love my X4, but I feel like I treat it with kid gloves.”</p>
+        <h4>Goals</h4><ul><li>Read in every spare minute, away from her phone</li><li>Own her books outright, outside any one store</li><li>Carry the reader every day, even in a pocket</li></ul>
+        <h4>Frustrations</h4><ul><li>The screen feels fragile: “I am always scared that the screen might crack”</li><li>A proprietary pogo charger, when everything else she owns is USB-C</li><li>Loading books means pulling out the microSD card and copying files on a computer</li></ul>
+        <h4>Scenario: Friday commute</h4><p>Her train is delayed. At home the reader is almost dead and the pogo charger is at work, so she reads on her phone: exactly what she bought the reader to avoid. She needs one that survives drops and charges with any cable she owns.</p>
+        <p class="muted">I based Nora on XTEINK owners in the survey, their written frustrations and Reddit. Owners rated durability lowest (3.53 of 5), and 8 written comments asked to load books without a computer.</p>
+      </div>
+    </div>
+</div>
+    </div>
+    <div class="panel" id="define">
+<div class="block" id="blackbox">
+    <p class="eyebrow">Black box and functional model</p>
+    <h2>Five functions change from the X3 to R2-A</h2>
+    <p>The black box sets the system boundary: what goes in and out of the reader. The function stays the same (display a book for reading anywhere, in one hand), but five of the flows change. The hand enters as force and commands. Below, the X3 is on the left and R2-A on the right; orange marks a pain point from the user data on the X3 side and a changed flow on the R2-A side.</p>
+    <figure><a href="assets/img/black_box_before_after.png"><img class="zoom" src="assets/img/black_box_before_after.png" alt="Black box of the XTEINK X3 and of the redesign, side by side" loading="lazy"></a></figure>
+    <div class="g2" style="align-items:start">
+      <div>
+        <h3>Changed functions: power, keys, hint bar, charging and impact</h3>
+        <p>The functional model shows where the X3 fails users (solid lines are energy, dashed lines are signals). Five functions changed, each for a top need:</p>
+        <ul>
+          <li><b>Import electricity:</b> a USB-C port replaces the proprietary pogo pins</li>
+          <li><b>Switch power:</b> a dedicated power button, marked with the power symbol, replaces holding an unmarked key</li>
+          <li><b>Sense command:</b> distinct, textured keys replace the two-half rockers</li>
+          <li><b>Display page:</b> a hint bar that stays on while reading</li>
+          <li><b>Absorb impact:</b> a thicker shell, recessed screen and foam</li>
+        </ul>
+      </div>
+      <figure style="margin:0"><a href="assets/img/functional_model_before_after.png"><img class="zoom" src="assets/img/functional_model_before_after.png" alt="Functional model before and after the redesign" loading="lazy"></a></figure>
+    </div>
+</div>
+<div class="block" id="hoq">
+    <p class="eyebrow">House of Quality</p>
+    <h2>Width ranks first among 28 engineering specs</h2>
+    <p>Needs and weights come from the user data. The relationship scores and roof correlations are my engineering judgment, and targets marked * are assumptions I haven't validated yet. Click the chart to open it full size.</p>
+    <figure><a href="assets/img/house_of_quality_full.png"><img class="zoom" src="assets/img/house_of_quality_full.png" alt="Full House of Quality: 26 customer needs by 28 engineering requirements" loading="lazy"></a></figure>
+    <div class="g3">
+      <div class="card"><h4>Keep it narrow</h4><p>Width scored highest. I kept close to the X3’s width (67.8 vs 63.7 mm) and made the device longer instead, as P4 asked: “longer but not wider.”</p></div>
+      <div class="card"><h4>Make “obvious” testable</h4><p>Clear controls became measurable specs: can a new user name every key unaided, and how fast can they turn it on?</p></div>
+      <div class="card"><h4>Thin vs tough</h4><p>The roof shows the main trade-off: a bigger battery and drop protection both add thickness. I accepted about 12 mm, which round-1 testers called the limit.</p></div>
+    </div>
+</div>
+    </div>
+    <div class="panel" id="ideate">
+<div class="block" id="ideas">
+    <p class="eyebrow">Idea generation</p>
+    <h2>Four methods produced five concepts</h2>
+    <p>I generated ideas four ways: a mind map, C-Sketch rounds, ten analogies and TRIZ. The mind map came first, branching from the top needs in MindMup, and I sketched five concepts from it.</p>
+    <figure><a href="assets/img/mindmap.png"><img class="zoom" src="assets/img/mindmap.png" alt="Mind map of design ideas branching from the top needs" loading="lazy"></a></figure>
+    <div class="ll-grid" style="grid-template-columns:repeat(5,1fr)">
+      <div><p class="lab">A <span>Grip spine</span></p><div class="ph"><img src="assets/img/concept_A.jpg" alt="Concept A sketch: grip spine" loading="lazy"></div></div>
+      <div><p class="lab">B <span>Bumper shell</span></p><div class="ph"><img src="assets/img/concept_B.jpg" alt="Concept B sketch: bumper shell" loading="lazy"></div></div>
+      <div><p class="lab">C <span>Book folio</span></p><div class="ph"><img src="assets/img/concept_C.jpg" alt="Concept C sketch: book folio" loading="lazy"></div></div>
+      <div><p class="lab">D <span>Clear controls</span></p><div class="ph"><img src="assets/img/concept_D.jpg" alt="Concept D sketch: clear controls" loading="lazy"></div></div>
+      <div><p class="lab">E <span>Back paddles</span></p><div class="ph"><img src="assets/img/concept_E.jpg" alt="Concept E sketch: back paddles" loading="lazy"></div></div>
+    </div>
+    <h3>C-Sketch led to distinct keys and an always-on hint bar</h3>
+    <p>Each sketch was passed on and marked up in a new color. The notes asked for signifiers on On/Off, Next and Prev, designated up and down keys, and a home key to exit a book. These became the distinct keys and the hint bar.</p>
+    <div class="cs-grid">
+      <figure class="a"><a href="assets/img/c_sketch_1.png"><img class="zoom" src="assets/img/c_sketch_1.png" alt="C-Sketch: e-reader with notes to add signifiers and designated up and down keys" loading="lazy"></a><figcaption>Add signifiers, and designated up and down keys</figcaption></figure>
+      <figure class="b"><a href="assets/img/c_sketch_2.png"><img class="zoom" src="assets/img/c_sketch_2.png" alt="C-Sketch: signifiers on every key, with a note to add a home key" loading="lazy"></a><figcaption>Signifiers on every key, and a note to add a home key</figcaption></figure>
+      <figure class="c"><a href="assets/img/c_sketch_3.png"><img class="zoom" src="assets/img/c_sketch_3.png" alt="C-Sketch: pocket e-reader with page keys under the screen and a home button" loading="lazy"></a><figcaption>Page keys under the screen and a home button</figcaption></figure>
+    </div>
+
+    <h3>Three of ten analogies shaped the controls</h3>
+    <div class="tbl"><table>
+      <tr><th>Analogy</th><th>What it solves</th><th>E-reader idea</th><th>Need (weight)</th></tr>
+      <tr><td colspan="4" style="background:var(--soft);font-weight:700;color:var(--accent)">Near domain: other handheld electronics</td></tr>
+      <tr class="hi"><td>Handheld game console</td><td>Each button has its own shape; power slide on the top edge</td><td>Shaped page keys, a round menu key, power on the top edge</td><td>Buttons clear (5), obvious power (5)</td></tr>
+      <tr><td>Rugged phone case</td><td>Soft corners with air pockets absorb a corner drop</td><td>TPU corner bumpers over a PETG shell</td><td>Survives drops (5)</td></tr>
+      <tr><td>Asymmetric e-reader grip</td><td>One thick edge holds the battery; page keys under the thumb</td><td>Battery in a grip edge, page keys on that edge</td><td>One-hand grip (5), thumb reach (3)</td></tr>
+      <tr class="hi"><td>TV remote</td><td>A tactile dot marks the home key; rare keys are small or recessed</td><td>Ridged Next key, recessed reset pinhole, smaller Menu key</td><td>Accidental presses (4), buttons clear (5)</td></tr>
+      <tr><td>Portable power bank</td><td>Press shows battery level; hold to turn on; USB-C</td><td>Status LED by the USB-C port, press-and-hold to wake</td><td>Obvious power (5), USB-C (4)</td></tr>
+      <tr><td colspan="4" style="background:var(--soft);font-weight:700;color:var(--accent)">Distant domain: no screen or electronics</td></tr>
+      <tr><td>Wall light switch</td><td>Switch position shows on or off even when the bulb is off</td><td>Power slide switch with a color indicator</td><td>Obvious power (5)</td></tr>
+      <tr><td>Bike helmet foam</td><td>Crushable foam absorbs the impact</td><td>Replaceable TPU lattice corners</td><td>Survives drops (5), repairable (2)</td></tr>
+      <tr><td>Tree frog toe pads</td><td>Micro-textured pads grip wet surfaces</td><td>Finely textured TPU back for grip with damp hands</td><td>One-hand grip (5), damp hands (3)</td></tr>
+      <tr class="hi"><td>Trumpet valves, clarinet keys</td><td>Keys at distinct heights and shapes, worked without looking</td><td>Page keys with different textures (ridged Next, smooth Prev) where the thumb rests</td><td>Buttons clear (5), thumb reach (3)</td></tr>
+      <tr><td>Hardcover book</td><td>Opening the cover starts reading; closing it stops</td><td>A folio cover that wakes and sleeps the reader with a magnet</td><td>Obvious power (5), quick to pick up (5)</td></tr>
+    </table></div>
+    <p class="cap">Highlighted rows made it into the final R2-A design.</p>
+
+    <h3>TRIZ resolved three conflicts from the House of Quality roof</h3>
+    <div class="tbl"><table>
+      <tr><th>Conflict</th><th>TRIZ parameters</th><th>Principles found</th><th>What I used</th></tr>
+      <tr><td>Drop protection vs thickness</td><td>Improving: 14 Strength<br>Worsening: 7 Volume</td><td>10 Preliminary action, 15 Dynamism, 14 Spheroidality, 7 Nesting</td><td>Screen floated on foam and recessed below a lip; rounded corners; ribbed internal frame</td></tr>
+      <tr><td>Battery life vs weight</td><td>Improving: 15 Duration of action<br>Worsening: 1 Weight</td><td>19 Periodic action, 5 Joining, 34 Discarding, 31 Porous materials</td><td>Deep sleep between page turns (e-paper holds the page with no power); clip-on light as an accessory</td></tr>
+      <tr><td>Easy buttons vs accidental presses</td><td>Improving: 33 User friendliness<br>Worsening: 27 Reliability</td><td>17 New dimension, 27 Cheap short life, 8 Counterweight, 40 Composites</td><td>Guard ring around Menu (a new plane); hold to power off (time as a dimension)</td></tr>
+    </table></div>
+
+    <h3>A TV remote’s raised dot and a guard ring carried into CAD</h3>
+    <div class="g2" style="margin-top:32px">
+      <div class="card"><span class="tag">Analogy</span><h4 style="margin-top:10px">A TV remote’s raised dot</h4><p>A TV remote’s raised dot lets you find a key by touch in the dark, so I gave R2-A a smooth Prev key and a ridged Next key.</p><img src="assets/img/analogy_keys.png" alt="CAD close-up of smooth and ridged keys" style="margin-top:14px" loading="lazy"></div>
+      <div class="card"><span class="tag">TRIZ</span><h4 style="margin-top:10px">Easy to press vs no accidental presses</h4><p>Keys that are easy to press also get pressed by accident. A guard ring around Menu and hold-to-power-off solve both.</p><img src="assets/img/triz_guard_ring.png" alt="CAD close-up of the guard ring around the Menu key" style="margin-top:14px;max-height:220px" loading="lazy"></div>
+    </div>
+</div>
+    </div>
+    <div class="panel" id="prototype">
+<div class="block" id="round1">
+    <p class="eyebrow">Preliminary prototyping</p>
+    <h2>Four looks-like prints and a first works-like</h2>
+    <p>I modeled the concepts in CAD around block models of the real parts (screen, board, battery, microSD board), then 3D printed them in PLA so people could hold them.</p>
+    <div class="ll-grid">
+      <div><p class="lab">LL1 <span>Slab, clear controls</span></p><div class="render"><img src="assets/img/r1_LL1.png" alt="CAD render of LL1, a slab with three keys under the screen" loading="lazy"></div></div>
+      <div><p class="lab">LL2 <span>Grip spine</span></p><div class="render"><img src="assets/img/r1_LL2.png" alt="CAD render of LL2, with a thick grip spine on one edge" loading="lazy"></div></div>
+      <div><p class="lab">LL3 <span>Folio body</span></p><div class="render"><img src="assets/img/r1_LL3.png" alt="CAD render of the LL3 reader body, without its folio cover" loading="lazy"></div></div>
+      <div><p class="lab">LL4 <span>Bumper for LL1</span></p><div class="render"><img src="assets/img/r1_LL4.png" alt="CAD render of LL4, a bumper that wraps LL1" loading="lazy"></div></div>
+    </div>
+    <h4 style="margin-top:36px">In hand</h4>
+    <!-- Slot for the LL2 grip spine photo: add assets/img/r1_LL2_inhand.jpg as a third .ph tile once it's taken. -->
+    <div class="ll-hands">
+      <div><p class="lab-top">LL1 slab</p><div class="ph"><img src="assets/img/r1_LL1_inhand.jpg" alt="Printed LL1 slab in one hand, its three keys under the thumb" loading="lazy"></div></div>
+      <div><p class="lab-top">LL3 folio body</p><div class="ph"><img src="assets/img/r1_LL3_inhand.jpg" alt="Printed LL3 folio body in one hand" loading="lazy"></div></div>
+    </div>
+    <p class="muted" style="margin-top:16px">The LL3 render shows the reader body only; the folio cover isn't in it. Printed in rigid PLA, the LL3 folio cover and the LL4 bumper didn't work. I'll try both again in a flexible material such as TPU (see Future work).</p>
+    <div class="g2" style="margin-top:24px;align-items:center">
+      <figure style="margin:0"><img src="assets/img/works_like_v0_vs_X3_nov17.jpg" alt="First works-like: e-paper screen and board next to an XTEINK X3" loading="lazy" style="max-height:520px;width:auto"></figure>
+      <div>
+        <h3>The first works-like ran on Nov 17: screen, board and early firmware</h3>
+        <p>In parallel I brought up the electronics: a Seeed XIAO ePaper board (ESP32-S3 microcontroller) driving a 4.26 in e-paper screen, shown next to the X3. On Nov 17 it ran my early reader firmware on USB power. The battery, microSD board and external keys still had to be added.</p>
+        
+      </div>
+    </div>
+</div>
+<div class="block" id="feedback">
+    <p class="eyebrow">User feedback</p>
+    <h2>Testers wanted a top power button and separate keys</h2>
+    <h3>Round 1: distinct keys and a top power button tested best</h3>
+    <div class="g2">
+      <div class="card"><h4>Distinct keys</h4><p>Testers found three separate keys “a lot more clear” than the X3’s rockers, especially with each key named on screen.</p></div>
+      <div class="card"><h4>Power button</h4><p>Testers looked for power on the top edge, “like a phone.”</p></div>
+      <div class="card"><h4>Spine and folio</h4><p>The spine felt “too cramped”; the folio was thick and rigid.</p></div>
+      <div class="card"><h4>Key placement and thickness</h4><p>Side keys worked one-handed, but Menu was “way too low” to reach with a thumb. About 12 mm felt like the thickest testers would accept.</p></div>
+    </div>
+    <h3>Round 2: R2-A and R2-B felt close, with R2-A slightly ahead</h3>
+    <p>All three share a power button and USB-C on the top edge and Menu centered on the chin, at 67.8 × 119.4 × 12.05 mm. Only the page keys move. In hand, R2-A and R2-B felt close, and R2-A got slightly better feedback.</p>
+    <!-- Round-2 tester details (how many testers, quotes per form) still to come from Luke. -->
+    <div class="proto-row">
+      <div class="hd"><h4>R2-A Thumb rail</h4><p>Next sits above Prev on one edge, same size but a different texture. Shown in CAD, then in the left and right hand.</p></div>
+      <div class="tiles">
+        <div class="render"><img src="assets/img/r2a_render.png" alt="CAD render of R2-A with Next and Prev stacked on the right edge" loading="lazy"></div>
+        <div class="ph"><span class="tl">Left hand</span><img src="assets/img/r2a_inhand_left.jpg" alt="Printed R2-A in the left hand" loading="lazy"></div>
+        <div class="ph"><span class="tl">Right hand</span><img src="assets/img/r2a_inhand_right.jpg" alt="Printed R2-A in the right hand" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="proto-row">
+      <div class="hd"><h4>R2-B Mirror</h4><p>Next on the right edge, Prev on the left. Shown in CAD, then in the left and right hand.</p></div>
+      <div class="tiles">
+        <div class="render"><img src="assets/img/r2b_render.png" alt="CAD render of R2-B with one page key on each side edge" loading="lazy"></div>
+        <div class="ph"><span class="tl">Left hand</span><img src="assets/img/r2b_inhand_left.jpg" alt="Printed R2-B in the left hand" loading="lazy"></div>
+        <div class="ph"><span class="tl">Right hand</span><img src="assets/img/r2b_inhand_right.jpg" alt="Printed R2-B in the right hand" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="proto-row">
+      <div class="hd"><h4>R2-C Console</h4><p>Prev, Menu and Next in a tray under the screen.</p></div>
+      <div class="tiles">
+        <div class="render"><img src="assets/img/r2c_render.png" alt="CAD render of R2-C with three keys in a tray under the screen" loading="lazy"></div>
+        <div class="ph"><img src="assets/img/r2c_inhand.jpg" alt="Printed R2-C in one hand, thumb on the key tray" loading="lazy"></div>
+        <div class="verdict"><b>Tray</b><p>Laid out like a handheld game console. The tray guarded best against accidental presses, but in one hand it held no better than the X3.</p></div>
+      </div>
+    </div>
+</div>
+    </div>
+    <div class="panel" id="select">
+<div class="block" id="selection">
+    <p class="eyebrow">Pugh chart and decision matrices</p>
+    <h2>R2-A scored +16 against the X3, ahead of R2-C (+15) and R2-B (+11)</h2>
+    <div class="tbl"><table>
+      <tr><th>Criterion (weight)</th><th class="c">R2-A Thumb rail</th><th class="c">R2-B Mirror</th><th class="c">R2-C Console</th></tr>
+      <tr><td>Obvious power on and off (5)</td><td class="c">+1</td><td class="c">+1</td><td class="c">+1</td></tr>
+      <tr><td>Button function clear (5)</td><td class="c">+1</td><td class="c">+1</td><td class="c">+1</td></tr>
+      <tr><td>Comfortable one-hand hold (5)</td><td class="c">+1</td><td class="c">+1</td><td class="c">0</td></tr>
+      <tr><td>Withstands drops (5)</td><td class="c">+1</td><td class="c">+1</td><td class="c">+1</td></tr>
+      <tr><td>Pocket-sized, not wider (4)</td><td class="c">0</td><td class="c">−1</td><td class="c">0</td></tr>
+      <tr><td>Prevents accidental presses (4)</td><td class="c">0</td><td class="c">−1</td><td class="c">+1</td></tr>
+      <tr><td>Cost and simple to build (4)</td><td class="c">0</td><td class="c">−1</td><td class="c">0</td></tr>
+      <tr><td>Turns pages more than one way (4)</td><td class="c">−1</td><td class="c">0</td><td class="c">−1</td></tr>
+      <tr><td>Controls within thumb reach (3)</td><td class="c">+1</td><td class="c">+1</td><td class="c">0</td></tr>
+      <tr><td>Works in either hand (3)</td><td class="c">−1</td><td class="c">0</td><td class="c">0</td></tr>
+      <tr class="hi"><td>Weighted total</td><td class="c">+16</td><td class="c">+11</td><td class="c">+15</td></tr>
+    </table></div>
+    <p class="cap">The datum is the XTEINK X3. Each concept scores +1 (better), 0 (same) or −1 (worse) on each criterion, weighted by the needs list.</p>
+
+    <h3>Decision matrices picked a power button with a storage switch, and back magnets for accessories</h3>
+    <div class="g2">
+      <div>
+        <h4>Power control (of 105)</h4>
+        <div class="bars">
+          <div class="bar"><span>Button + storage switch</span><div class="b hi" style="width:85.7%"></div><span class="v">90</span></div>
+          <div class="bar"><span>Slide switch only</span><div class="b" style="width:80%"></div><span class="v">84</span></div>
+          <div class="bar"><span>Button only</span><div class="b" style="width:76.2%"></div><span class="v">80</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>Accessories (of 85)</h4>
+        <div class="bars">
+          <div class="bar"><span>Back magnets</span><div class="b hi" style="width:80%"></div><span class="v">68</span></div>
+          <div class="bar"><span>None</span><div class="b" style="width:65.9%"></div><span class="v">56</span></div>
+          <div class="bar"><span>TPU bumper</span><div class="b" style="width:51.8%"></div><span class="v">44</span></div>
+          <div class="bar"><span>Printed folio</span><div class="b" style="width:48.2%"></div><span class="v">41</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="note"><b>I picked R2-A for three reasons.</b> It scored highest in the Pugh chart (+16). Round-2 testers slightly preferred how it felt in hand over R2-B. And it wires most simply: its Next, Prev and Power keys sit beside the board’s button pins, so the wires are short and none cross, while R2-B’s Prev wire would have crossed the battery.</div>
+</div>
+    </div>
+    <div class="panel" id="build">
+<div class="block" id="prototypes">
+    <p class="eyebrow">Final prototypes</p>
+    <h2>Every R2-A control works on the prototype</h2>
+    <h3 id="workslike">Works-like: all four keys, microSD, battery and USB-C charging</h3>
+    <div class="g2" style="align-items:start">
+      <figure style="margin:0"><img src="assets/img/workslike_photo.jpg" alt="The finished works-like prototype in its printed tray" loading="lazy"></figure>
+      <div>
+        <p class="muted" style="margin:0"><a href="#result">The demo video is in the result section above.</a></p>
+        <p style="margin-top:20px">A printed tray holds every part where it sits in R2-A. All four keys, the battery, USB-C charging and the microSD card work. I loaded 8 books for testing; the 32 GB card has room for thousands.</p>
+        <p class="muted"><b>Core electronics:</b> Seeed EE05 board (XIAO ESP32-S3 microcontroller) · 4.26 in e-paper · 1000 mAh LiPo battery · microSD board · 4 keys: Power, Prev, Menu, Next</p>
+      </div>
+    </div>
+
+    <h3>Each key wires to its own pin, with short runs that never cross</h3>
+    <p>Each key is a switch to ground on its own pin of the board. The microSD board talks over SPI (a 4-wire serial bus it shares with the screen), the battery plugs into a JST connector, and the screen connects by a 24-pin ribbon cable.</p>
+    <figure><a href="assets/img/wiring_overview.png"><img class="zoom" src="assets/img/wiring_overview.png" alt="High-level wiring diagram of the device" loading="lazy"></a></figure>
+
+    <h3>The screens show each key by its shape and where it is</h3>
+    <p>I wrote the firmware in C++ on the Arduino framework, built it with PlatformIO, and load it onto the board over USB-C. It saves the page on every turn. Off is deep sleep, and the e-paper keeps the OFF screen visible with no power. In testing, no screen showed where the keys were, so the OFF screen is now a map of the keys, and every screen draws the keys as their shapes. These screens come from the firmware’s desktop preview; the video shows the earlier text labels.</p>
+    <div class="g4">
+      <div><p class="lab-top">Reading <span class="muted">key shapes in the hint bar</span></p><img src="assets/img/fw_reading.png" alt="Reading screen: smooth Prev, round Menu and ridged Next icons in the hint bar" loading="lazy"></div>
+      <div><p class="lab-top">Menu <span class="muted">same keys, new actions</span></p><img src="assets/img/fw_menu.png" alt="Menu screen with the same key icons labeled Up, Select and Down" loading="lazy"></div>
+      <div><p class="lab-top">How to use <span class="muted">each key by shape and place</span></p><img src="assets/img/fw_help.png" alt="How-to-use screen listing each key with its icon, where it is and what it does" loading="lazy"></div>
+      <div><p class="lab-top">Off <span class="muted">a map of the keys</span></p><img src="assets/img/fw_off.png" alt="Off screen with an arrow to the power button, Next and Prev labeled beside their keys, Menu labeled above the round key, and the saved book" loading="lazy"></div>
+    </div>
+
+    <h3>Parts cost about $55 per unit</h3>
+    <div class="tbl"><table>
+      <tr><th>Part</th><th class="c">Per unit</th></tr>
+      <tr><td>XIAO ePaper kit EE05: ESP32-S3 board + 4.26 in e-paper</td><td class="c">$27.98</td></tr>
+      <tr><td>LiPo battery, 1000 mAh</td><td class="c">$7.49</td></tr>
+      <tr><td>32 GB microSD card*</td><td class="c">$13.00</td></tr>
+      <tr><td>microSD Card BFF</td><td class="c">$2.75</td></tr>
+      <tr><td>4 tactile switches*</td><td class="c">$0.50</td></tr>
+      <tr><td>Wiring*</td><td class="c">$1.50</td></tr>
+      <tr><td>3D-printed shell, foam tape, inserts*</td><td class="c">$2.00</td></tr>
+      <tr class="hi"><td>Total</td><td class="c">≈ $55</td></tr>
+    </table></div>
+    <p class="cap">* My estimate of the per-unit share of a multi-pack. The total leaves out tools. An X3 sells for about $70 to $80.</p>
+
+    <h3 id="lookslike" style="margin-top:64px">Looks-like: the R2-A form at 67.8 × 119.4 × 12.05 mm</h3>
+    <div class="g2" style="align-items:center">
+      <figure style="margin:0"><img src="assets/img/r2a_render.png" alt="R2-A thumb rail render" loading="lazy"></figure>
+      <div>
+        <p>Next sits over Prev on the right edge. The two keys are the same size with different textures (smooth Prev, ridged Next). The power button and USB-C port are on the top edge, and Menu sits below the screen inside a guard ring.</p>
+        <p>It is about 4 mm wider and 22 mm longer than the X3, which makes room for a larger 4.26 in screen.</p>
+        <p class="muted">The looks-like print shows the outside form only. The beta shell (below) is the version laid out to hold the parts.</p>
+      </div>
+    </div>
+</div>
+    </div>
+    <div class="panel" id="beta">
+<div class="block" id="betaplan">
+    <p class="eyebrow">Beta prototype plan</p>
+    <h2>The beta puts the working electronics inside the R2-A shell</h2>
+    <p>In the proposed layout, the board at the top puts USB-C on the top edge, and the battery shifts left to free a strip for the side keys.</p>
+    <div class="g2" style="align-items:start">
+      <figure style="margin:0"><a href="assets/img/beta_layout.png"><img class="zoom" src="assets/img/beta_layout.png" alt="Front view of the R2-A with each part labeled: controller board, microSD reader, battery, screen cable, magnets, and the power, page and menu keys" loading="lazy"></a></figure>
+      <div>
+        <h3 style="margin-top:0">The parts stack up to 12.05 mm</h3>
+        <p>Back 2.0 · parts 6.5 · foam 1.12 · e-paper 0.93 · front lip 1.5 mm. The 7 mm board sits in a 1 mm pocket in the back.</p>
+        <figure><img src="assets/img/beta_sections.png" alt="Side section of the R2-A showing the back shell, battery, controller boards, foam tape, e-paper screen and front lip, 12.05 mm in total" loading="lazy"></figure>
+        <h3>Robustness: a floated screen, a screwed-together shell and 1 m drop tests</h3>
+        <ul>
+          <li>Screen recessed 1.5 mm below a raised lip and floated on foam, not clamped</li>
+          <li>Board drops straight into its pocket (sliding it in can snap the side buttons)</li>
+          <li>A raised power symbol on the power button, so it can’t be mistaken for the smooth Prev key</li>
+          <li>M2 heat-set inserts and screws, no snap fits, so it can be opened and repaired</li>
+          <li>PETG shell with TPU corners, to be drop-tested from 1 m on every face</li>
+        </ul>
+        <p><a href="downloads/R2A_thumb_rail.step" download>Download the R2-A CAD model (STEP, 0.3 MB)</a></p>
+      </div>
+    </div>
+</div>
+<div class="block" id="future">
+    <p class="eyebrow">Future work</p>
+    <h2>Next: retest with users, try TPU, and build a custom board</h2>
+    <div class="steps">
+      <div class="card"><h4>Retest with users</h4><p>Put the beta in new hands and repeat the same think-aloud task, measuring the House of Quality targets: power-on time, keys named unaided and task time vs the X3’s 516 s.</p></div>
+      <div class="card"><h4>Try new materials</h4><p>Print shells in PETG and TPU for drop tests, try the folio cover and bumper again in flexible TPU, and use multi-color prints for magnetic accessories like a clip-on light.</p></div>
+      <div class="card"><h4>Custom PCB</h4><p>Put the keys, microSD and charging on one board, which would make the reader thinner (about 7 to 8 mm) and cheaper.</p></div>
+      <div class="card"><h4>CrossPoint and an open-source release</h4><p>Move to the open-source CrossPoint firmware (EPUBs on the device, Wi-Fi book upload) and publish the CAD, parts list and wiring.</p></div>
+    </div>
+</div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="next"><a href="#top"><span class="t"><svg class="arr-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>Back to top</span></a><a href="index.html"><span class="t">Home<svg class="arr-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span></a></div>
+    <div class="bottom" style="margin-top:24px">
+      <span>© 2026 Luke Pronga · Built on Seeed Studio hardware; inspired by the open-source <a class="inl" href="https://github.com/crosspoint-reader">CrossPoint</a> reader firmware. Persona photos are free stock images, not the people I interviewed.</span>
+      <span><a href="mailto:lpronga@utexas.edu">lpronga@utexas.edu</a><a href="https://www.linkedin.com/in/luke-pronga/">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

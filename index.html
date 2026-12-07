@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luke Pronga · Mechanical Engineer</title>
+<meta name="description" content="Luke Pronga: robotics software intern at Roboligent, finishing an M.S. in Mechanical Engineering (dynamic systems and controls) at UT Austin.">
+<meta property="og:title" content="Luke Pronga · Mechanical Engineer">
+<meta property="og:image" content="assets/img/cover_ereader.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <a class="home" href="index.html">Luke Pronga</a>
+  <a href="#work">Work</a>
+  <a href="#about" class="hide-s">About</a>
+  <a href="https://www.linkedin.com/in/luke-pronga/" class="hide-s">LinkedIn</a>
+  <a class="cta" href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <p class="who rv">Luke Pronga</p>
+    <h1 class="rv">Mechanical engineer working in robotics and product design.</h1>
+    <p class="lead read rv" style="margin-top:28px">I’m a robotics software intern at <a class="hl-ink" href="https://roboligent.com/">Roboligent</a> and finishing my M.S. in Mechanical Engineering at <b class="hl-ut">UT Austin</b>, focused on dynamic systems and controls.</p>
+  </div>
+</header>
+
+<!-- WORK -->
+<section class="sec tight" id="work">
+  <div class="wrap">
+    <div class="work-head rv">
+      <div><p class="label">Selected work</p><h2 style="margin:0">Projects</h2></div>
+    </div>
+
+    <a class="pcard feature rv" href="ereader.html">
+      <div class="media ph cover-wrap"><img src="assets/img/cover_ereader_bg.jpg" alt="CAD render of the final R2-A form" width="1800" height="960"><video class="cover-vid" autoplay muted loop playsinline preload="auto" poster="assets/video/workslike_demo_poster.jpg" aria-label="The working prototype powering on, turning pages, opening a chapter and powering off"><source src="assets/video/workslike_loop.mp4" type="video/mp4"></video></div>
+      <div class="meta">
+        <h3>Pocket e-reader redesign</h3>
+        <span class="tags">Case study · 2026</span>
+      </div>
+      <p>I redesigned a pocket e-reader so first-time readers can switch it on and use it without instructions. I started from 5 user interviews and a 138-person survey and finished with a working ESP32 prototype and a 3D-printed form.</p>
+      <div class="chips" style="margin-top:14px"><span>User research</span><span>Product design</span><span>CAD</span><span>Embedded C++</span></div>
+    </a>
+
+    <div class="split past rv">
+      <div class="side"><h3>Past projects</h3><div class="pp-arrows"><button class="pp-prev" type="button" aria-label="Previous projects">←</button><button class="pp-next" type="button" aria-label="More projects">→</button></div></div>
+      <div class="pp-list" tabindex="0" aria-label="Past projects, scroll sideways">
+        <article class="pp-card">
+          <div class="pp-media"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/spring_rig_poster.jpg" aria-label="Spring calibration rig animation"><source src="assets/video/spring_rig.mp4" type="video/mp4"></video></div>
+          <div class="pp-body">
+            <div class="jh"><b>Automated spring calibration system</b><span class="when">Aug 2025 to May 2026</span></div>
+            <p class="role">Senior capstone, sponsored by Roboligent</p>
+            <ul><li>Led CAD and FEA in SolidWorks for an automated rig that calibrates torsion springs for series-elastic actuators.</li><li>Took the design from customer needs to target specs, concept selection, design-for-X and prototyping.</li></ul>
+          </div>
+        </article>
+        <article class="pp-card">
+          <div class="pp-media"><img src="assets/img/go_fetch_spot.jpg" alt="Boston Dynamics Spot used in Go Fetch" loading="lazy"></div>
+          <div class="pp-body">
+            <div class="jh"><b>Go Fetch: object retrieval on Boston Dynamics Spot</b><span class="when">Nov to Dec 2025</span></div>
+            <p class="role">Robotics autonomy engineer</p>
+            <ul><li>Built a ROS2 behavior tree that sequences Spot’s tasks, handles state changes and recovers from failures.</li><li>Joined YOLOv8 detection, Nav2 path planning and MoveIt grasping into one closed loop.</li></ul>
+          </div>
+        </article>
+        <article class="pp-card">
+          <div class="pp-media"><img src="assets/img/wall_climber.jpg" alt="Wall-climbing robot" loading="lazy"></div>
+          <div class="pp-body">
+            <div class="jh"><b>Wall-climbing robot</b><span class="when">Jan to May 2025</span></div>
+            <p class="role">Robot mechanism design course</p>
+            <ul><li>Designed an electromagnet wall-climbing robot with single-motor four-bar locomotion, and checked it with a MATLAB kinematic analysis.</li></ul>
+          </div>
+        </article>
+        <article class="pp-card">
+          <div class="pp-media"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/combat_robot_poster.jpg" aria-label="Combat robot video"><source src="assets/video/combat_robot.mp4" type="video/mp4"></video></div>
+          <div class="pp-body">
+            <div class="jh"><b>3-lb combat robot</b><span class="when">Jan to Mar 2024</span></div>
+            <p class="role">Team lead, Texas Robo Rumble competition</p>
+            <ul><li>Designed a 3-lb combat robot from scratch, then led a 5-person team through CAD, 3D printing and circuitry to build it.</li><li>Placed 3rd at the Texas Robo Rumble competition.</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT: education, experience, skills (from the résumé; no phone or clearance) -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="split">
+      <div class="side"><p class="label">About</p><h2>Experience</h2></div>
+      <div>
+
+        <h3>Education</h3>
+        <div class="edu">
+          <div class="jh"><b>The University of Texas at Austin</b><span class="when">Aug 2022 to May 2027</span></div>
+          <div class="deg"><span>M.S. Mechanical Engineering, concentration in Dynamic Systems and Controls</span><span class="gpa">GPA 4.00</span></div>
+          <div class="deg"><span>B.S. Mechanical Engineering, Engineering Honors, minor in Robotics</span><span class="gpa">GPA 3.92</span></div>
+        </div>
+
+        <h3 style="margin-top:56px">Work and research</h3>
+        <div class="jobs">
+          <div class="job">
+            <div class="jh"><b>Roboligent</b><span class="when">June 2026 to now · Austin, TX</span></div>
+            <p class="role">Robotics Software Engineering Intern</p>
+            <ul><li>Extended a Quest 3 to ROS2 teleoperation stack (C++, Unity/C#) with in-headset recording, pose presets and gripper limits.</li><li>Streamed live robot cameras into the Quest across machines (MJPEG), so an operator can drive the robot first-person from another room.</li><li>Connected Quest teleoperation to the Gazebo/RViz simulation, so new teleop features can be tested without hardware.</li><li>Built YuNet face blurring with an RTMO pose-based head-blur fallback, and fixed a video/state desync caused by dropped frames.</li><li>Scoped a bimanual pick-and-place client demo into a learnable SmolVLA task, then collected the data and trained the policy.</li></ul>
+          </div>
+          <div class="job">
+            <div class="jh"><b>Nuclear &amp; Applied Robotics Group, UT Austin</b><span class="when">Sept 2023 to May 2026</span></div>
+            <p class="role">Undergraduate Research Assistant</p>
+            <ul><li>Evaluated AR headsets and vendors for the lab’s robot teleoperation pipeline.</li><li>Cut robot-arm simulation cost with a 50% mesh reduction that kept the collision model accurate.</li><li>Researched and tested ROS2 autonomous mapping for unmanned ground vehicles in hazardous environments.</li></ul>
+          </div>
+          <div class="job">
+            <div class="jh"><b>Lockheed Martin Space</b><span class="when">Summer 2025</span></div>
+            <p class="role">Space Vehicle Simulation Intern</p>
+            <ul><li>Built an Arduino/Python diagnostic system for spacecraft simulation testbeds that cut diagnosis time by 90%.</li><li>Automated fault detection on signal-processing boards with visual indicators, validated by injecting signal errors.</li></ul>
+          </div>
+          <div class="job">
+            <div class="jh"><b>Lockheed Martin Space</b><span class="when">Summer 2024</span></div>
+            <p class="role">Systems Engineering Intern</p>
+            <ul><li>Ran and documented time-sensitive networking (TSN) hardware tests for vendor troubleshooting and validation.</li></ul>
+          </div>
+          <div class="job">
+            <div class="jh"><b>Lockheed Martin Space</b><span class="when">Summer 2023</span></div>
+            <p class="role">Mechatronics Engineering Intern</p>
+            <ul><li>Designed and rapid-prototyped an autonomous rover hub with inductive charging, environmental sensors and a garage door.</li><li>Demonstrated a bridge between autonomous tasking software and ROS, which became the team’s largest hardware integration.</li></ul>
+          </div>
+        </div>
+
+        <h3 style="margin-top:56px">Skills</h3>
+        <div class="skills">
+          <div class="srow"><b>Programming</b><span>Python, C++, C#, MATLAB, Java, Arduino</span></div>
+          <div class="srow"><b>Robotics and software</b><span>ROS2, MoveIt, Nav2, Gazebo, RViz, Unity, Meta Quest, OpenCV, SmolVLA, Docker, Git, Linux</span></div>
+          <div class="srow"><b>CAD and analysis</b><span>SolidWorks, Creo Parametric, Onshape, Autodesk Inventor, FEA</span></div>
+          <div class="srow"><b>Hardware</b><span>3D printing, laser cutting, CNC routing, soldering, shop tools</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2 class="rv">Contact</h2>
+    <div class="btns rv">
+      <a class="btn dark" href="mailto:lpronga@utexas.edu">lpronga@utexas.edu <span class="arr">→</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/luke-pronga/">LinkedIn</a>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Luke Pronga · Austin, TX</span>
+      <span><a href="#work">Work</a><a href="#about">About</a><a href="ereader.html">E-reader</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
